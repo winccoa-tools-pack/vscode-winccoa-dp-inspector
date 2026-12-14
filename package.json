@@ -1,7 +1,7 @@
 {
-  "name": "winccoa-dp-inspector",
-  "displayName": "WinCC OA DP Inspector",
-  "description": "Live datapoint inspector for WinCC OA — charts, subscriptions, and real-time value monitoring.",
+  "name": "vscode-winccoa-dp-inspector",
+  "displayName": "WinCC OA — Dp Inspector",
+  "description": "The template for WinCC OA VS Code extension",
   "publisher": "RichardJansich",
   "version": "0.0.2",
   "author": "RichardJansich",
@@ -9,14 +9,14 @@
   "icon": "resources/wincc_oa_dp_inspector_512.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/RichardJansich/vscode-winccoa-dp-inspector"
+    "url": "https://github.com/winccoa-tools-pack/vscode-winccoa-dp-inspector.git"
   },
   "bugs": {
-    "url": "https://github.com/RichardJansich/vscode-winccoa-dp-inspector/issues"
+    "url": "https://github.com/winccoa-tools-pack/vscode-winccoa-dp-inspector/issues"
   },
-  "homepage": "https://github.com/RichardJansich/vscode-winccoa-dp-inspector#readme",
+  "homepage": "https://github.com/winccoa-tools-pack/vscode-winccoa-dp-inspector#readme",
   "engines": {
-    "vscode": "^1.109.2"
+    "vscode": "^1.110.0"
   },
   "categories": [
     "Other"
@@ -129,7 +129,7 @@
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.6",
     "@types/node": "^25.5.0",
-    "@types/vscode": "^1.109.0",
+    "@types/vscode": "^1.110.0",
     "@typescript-eslint/eslint-plugin": "^8.57.1",
     "@typescript-eslint/parser": "^8.56.0",
     "@vscode/test-cli": "^0.0.12",
@@ -140,7 +140,7 @@
     "globals": "^17.4.0",
     "markdownlint-cli": "^0.48.0",
     "mocha": "^11.7.5",
-    "prettier": "^2.8.8",
+    "prettier": "^3.8.1",
     "ts-loader": "^9.5.4",
     "ts-node": "^10.9.2",
     "typescript": "^5.2.0",
