@@ -93,7 +93,7 @@
     "RichardJanisch.winccoa-project-admin"
   ],
   "scripts": {
-    "vscode:prepublish": "npm run compile",
+    "vscode:prepublish": "npm ci --prefix webview && npm run compile",
     "compile": "cd webview && npm run build && cd .. && webpack",
     "compile:extension": "webpack",
     "compile:webview": "cd webview && npm run build",
