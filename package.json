@@ -3,7 +3,7 @@
   "displayName": "WinCC OA — Dp Inspector",
   "description": "The template for WinCC OA VS Code extension",
   "publisher": "RichardJansich",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "RichardJansich",
   "license": "MIT",
   "icon": "resources/wincc_oa_dp_inspector_512.png",
@@ -93,7 +93,7 @@
     "RichardJanisch.winccoa-project-admin"
   ],
   "scripts": {
-    "vscode:prepublish": "npm run compile",
+    "vscode:prepublish": "npm ci --prefix webview && npm run compile",
     "compile": "cd webview && npm run build && cd .. && webpack",
     "compile:extension": "webpack",
     "compile:webview": "cd webview && npm run build",
